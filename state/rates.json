@@ -56,16 +56,16 @@
   "cohort_whole": {
    "tag": "кабинет целиком",
    "window": "2026-11-29—2026-12-12",
-   "orders_raw": 15708,
+   "orders_raw": 15712,
    "covered": 14312,
    "coverage": 0.911,
-   "bought": 5553,
-   "buyout_of_raw": 0.3535,
+   "bought": 5578,
+   "buyout_of_raw": 0.355,
    "payout_share": 0.5603,
    "spp_share": 0.3437,
-   "logistics_per_order": 192.0,
-   "logistics_fwd_per_order": 137.67,
-   "logistics_back_per_order": 54.33,
+   "logistics_per_order": 191.95,
+   "logistics_fwd_per_order": 137.63,
+   "logistics_back_per_order": 54.32,
    "logistics_back_share": 0.283,
    "events_per_order": 1.525,
    "deliveries": 14311,
@@ -117,7 +117,7 @@
    "storage_per_order": 0.0
   },
   "covered_to": "2026-12-20",
-  "updated_at": "2026-12-25T02:28:30+03:00"
+  "updated_at": "2026-12-25T22:51:48+03:00"
  },
  "ip": {
   "return_lag": {
@@ -175,16 +175,16 @@
   "cohort_whole": {
    "tag": "кабинет целиком",
    "window": "2026-11-29—2026-12-12",
-   "orders_raw": 6534,
+   "orders_raw": 6535,
    "covered": 5967,
    "coverage": 0.913,
-   "bought": 2305,
-   "buyout_of_raw": 0.3528,
+   "bought": 2318,
+   "buyout_of_raw": 0.3547,
    "payout_share": 0.556,
    "spp_share": 0.3411,
-   "logistics_per_order": 187.13,
-   "logistics_fwd_per_order": 133.82,
-   "logistics_back_per_order": 53.31,
+   "logistics_per_order": 187.1,
+   "logistics_fwd_per_order": 133.8,
+   "logistics_back_per_order": 53.3,
    "logistics_back_share": 0.2849,
    "events_per_order": 1.532,
    "deliveries": 5963,
@@ -236,6 +236,6 @@
    "storage_per_order": 0.0
   },
   "covered_to": "2026-12-20",
-  "updated_at": "2026-12-25T02:28:30+03:00"
+  "updated_at": "2026-12-25T22:51:48+03:00"
  }
 }
